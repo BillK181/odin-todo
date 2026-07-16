@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+<script defer src="main.js"></script></head>
+
+<body>
+
+<header>
+    <h1>Tasktastic</h1>
+</header>
+
+
+<main>
+
+    <!-- PROJECT VIEW -->
+    <div id="ProjectView">
+
+        <button id="back-projects" hidden>
+            ← Back to Projects
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT FORM -->
+    <div id="ProjectForm" class="form-panel" hidden>
+
+        <h2>New Project</h2>
+
+        <input 
+            id="projectTitle" 
+            placeholder="Project title"
+        >
+
+        <textarea 
+        id="projectDescription" 
+        placeholder="Description"></textarea>
+
+        <button id="create-project">
+            Create Project
+        </button>
+
+    </div>
+
+
+
+    <!-- PROJECT LIST -->
+    <section id="ProjectList">
+
+        <div id="ProjectActions">
+
+            <button id="add-project">
+                Add Project
+            </button>
+
+        </div>
+
+
+        <h2>Projects</h2>
+
+
+        <div id="Projects">
+            <!-- project cards go here -->
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <!-- TODO SECTION -->
+    <section id="TodoSection" hidden>
+
+
+        <!-- BACK BUTTON MUST BE OUTSIDE TODO VIEW -->
+        <button id="back-todos" hidden>
+            ← Back to Todos
+        </button>
+
+
+
+        <!-- TODO LIST VIEW -->
+        <div id="todoView">
+
+
+            <div id="TodoActions">
+
+                <button id="add-todo">
+                    Add Todo
+                </button>
+
+            </div>
+
+
+            <h2 id="TodoSectionTitle">
+                Todos
+            </h2>
+
+
+            <div id="ToDos">
+                <!-- todo cards go here -->
+            </div>
+
+
+        </div>
+
+
+
+
+
+        <!-- TODO CREATE / EDIT FORM -->
+        <section id="TodoForm" hidden>
+
+
+            <h2 id="TodoFormTitle">
+                New Todo
+            </h2>
+
+
+            <input 
+                id="todoTitle" 
+                placeholder="Title"
+            >
+
+
+            <textarea 
+                id="todoDescription" 
+                placeholder="Description">
+            </textarea>
+
+
+            <input 
+                id="dueDate" 
+                type="date"
+            >
+
+
+            <select id="priority">
+
+                <option value="low">
+                    Low
+                </option>
+
+                <option value="medium">
+                    Medium
+                </option>
+
+                <option value="high">
+                    High
+                </option>
+
+            </select>
+
+
+            <button id="create-todo">
+                Create Todo
+            </button>
+
+
+        </section>
+
+
+
+    </section>
+
+
+</main>
+
+
+</body>
+
+</html>
